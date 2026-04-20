@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Tarif Layanan</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background:#f4f6f9; }
+h1 { text-align: center; }
+input { width: 100%; padding: 10px; margin-bottom: 20px; border-radius:8px; border:1px solid #ccc; }
+table { width: 100%; border-collapse: collapse; background:white; }
+th, td { padding: 10px; border-bottom: 1px solid #ddd; text-align:left; }
+th { background:#007bff; color:white; }
+tr:hover { background:#f1f1f1; }
+</style>
+</head>
+<body>
+
+<h1>Katalog Tarif Layanan Balkesmas</h1>
+
+<input type="text" id="searchInput" placeholder="Cari nama perawatan...">
+
+<table id="tarifTable">
+<thead>
+<tr>
+<th>Kode</th>
+<th>Nama Perawatan</th>
+<th>Kategori</th>
+<th>Biaya (Rp)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>DRPARU</td><td>Dokter Spesialis Paru</td><td>Dokter Spesialis</td><td>90000</td></tr>
+<tr><td>ADM</td><td>Rekam Medik Luar Paket</td><td>Administrasi</td><td>5000</td></tr>
+<tr><td>DRANAK</td><td>Dokter Spesialis Anak</td><td>Dokter Spesialis</td><td>90000</td></tr>
+<tr><td>UMUM</td><td>Dokter Spesialis</td><td>Dokter Spesialis</td><td>90000</td></tr>
+<tr><td>DRDALAM</td><td>Dokter Spesialis Dalam</td><td>Dokter Spesialis</td><td>90000</td></tr>
+<tr><td>E2 Spiro</td><td>SPIROMETRI</td><td>Tindakan Khusus</td><td>37000</td></tr>
+<tr><td>E3 BDTES</td><td>BD TES</td><td>Tindakan Khusus</td><td>100000</td></tr>
+<tr><td>E4 SMOKER</td><td>SMOKER TEST BPJS</td><td>Tindakan Khusus</td><td>19000</td></tr>
+<tr><td>E4 SMOKER</td><td>SMOKER TEST UMUM</td><td>Tindakan Khusus</td><td>19000</td></tr>
+<tr><td>E5 EKG</td><td>EKG</td><td>Tindakan Khusus</td><td>48000</td></tr>
+<tr><td>E8 USG</td><td>USG Abdomen</td><td>Tindakan Khusus</td><td>243000</td></tr>
+<tr><td>EXERCISE</td><td>EXERCISE THERAPY</td><td>Tindakan Khusus</td><td>30000</td></tr>
+<tr><td>FIS1 BPJS</td><td>LATIHAN PERNAFASAN</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS1 UMUM</td><td>LATIHAN PERNAFASAN</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS2 BPJS</td><td>POSTURAL DRAINASE</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS2 UMUM</td><td>POSTURAL DRAINASE</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS3 BPJS</td><td>INFRA RED</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS3 UMUM</td><td>INFRA RED</td><td>Rajal Umum</td><td>20000</td></tr>
+<tr><td>FIS4 BPJS</td><td>IS4 SWD</td><td>Rajal Umum</td><td>30000</td></tr>
+<tr><td>FIS4 UMUM</td><td>FIS4 SWD</td><td>Rajal Umum</td><td>30000</td></tr>
+<tr><td>FIS8 BPJS</td><td>FIS8 ULTRASOUND SEDANG (US)</td><td>Rajal Umum</td><td>30000</td></tr>
+<tr><td>FIS8 UMUM</td><td>FIS8 ULTRASOUND SEDANG (US)</td><td>Rajal Umum</td><td>30000</td></tr>
+<tr><td>JASA</td><td>Pelayanan dalam kelas/harga dengan sopir</td><td>Administrasi</td><td>225000</td></tr>
+<tr><td>JAMBULAN</td><td>Pelayanan dampingi 1 perawat</td><td>Administrasi</td><td>225000</td></tr>
+<tr><td>JASA</td><td>Pelayanan kelas biasa dengan sopir</td><td>Administrasi</td><td>375000</td></tr>
+<tr><td>JAMBULAN</td><td>Pelayanan dampingi 1 perawat</td><td>Administrasi</td><td>425000</td></tr>
+<tr><td>KONS BPJS</td><td>KONSULTASI BERHENTI MEROKOK</td><td>Konsultasi</td><td>20000</td></tr>
+<tr><td>KONS UMUM</td><td>KONSULTASI BERHENTI MEROKOK</td><td>Konsultasi</td><td>20000</td></tr>
+<tr><td>KONS BPJS</td><td>KONSULTASI GIZI BPJS</td><td>Konsultasi</td><td>20000</td></tr>
+<tr><td>KONS UMUM</td><td>KONSULTASI GIZI UMUM</td><td>Konsultasi</td><td>20000</td></tr>
+<tr><td>KONS BPJS</td><td>KONSULTASI TEST KESEHATAN DR SPESIALIS</td><td>Konsultasi</td><td>50000</td></tr>
+<tr><td>KONS UMUM</td><td>KONSULTASI TEST KESEHATAN DR SPESIALIS</td><td>Konsultasi</td><td>50000</td></tr>
+<tr><td>MCU</td><td>Paket MCU Pemeriksaan Sederhana</td><td>Administrasi</td><td>172000</td></tr>
+<tr><td>obat 101</td><td>Paket Prok Hemis Nebul A</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 102</td><td>Paket Prok Hemis Nebul B</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 103</td><td>Paket Bronchitis Nebul C</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 104</td><td>Paket Bronchiektasis Nebul</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 105</td><td>Paket Bronchopneumonia Nebul</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 106</td><td>Paket Pneumonia Nebul</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 107</td><td>Paket Rhinitis Alergi A</td><td>Administrasi</td><td>35000</td></tr>
+<tr><td>obat 108</td><td>Paket Infeksi A</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 109</td><td>Paket Infeksi B</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 110</td><td>Paket Infeksi C</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 111</td><td>Paket Depresi Inj</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 112</td><td>Paket Febris</td><td>Administrasi</td><td>20000</td></tr>
+<tr><td>obat 113</td><td>Paket Inflamasi Inj A</td><td>Administrasi</td><td>35000</td></tr>
+<tr><td>obat 114</td><td>Paket Inflamasi Inj B</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 115</td><td>Paket Malaria Inj</td><td>Administrasi</td><td>10000</td></tr>
+<tr><td>obat 116</td><td>Paket Hepatitis Inj</td><td>Administrasi</td><td>5000</td></tr>
+<tr><td>obat 117</td><td>Paket Edema Inj</td><td>Administrasi</td><td>10000</td></tr>
+<tr><td>obat 118</td><td>Paket Alergi Inj</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 119</td><td>Paket Asma Inj</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 120</td><td>Paket Myeri Inj</td><td>Administrasi</td><td>10000</td></tr>
+<tr><td>obat 121</td><td>Paket Colic Inj</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 122</td><td>Paket Tetanus Inj</td><td>Administrasi</td><td>20000</td></tr>
+<tr><td>obat 123</td><td>Paket Tetanus Inj</td><td>Administrasi</td><td>10000</td></tr>
+<tr><td>obat 125</td><td>Paket Anti Tetanus</td><td>Administrasi</td><td>17000</td></tr>
+
+<tr><td>obat 126</td><td>Paket Asma II</td><td>Administrasi</td><td>125000</td></tr>
+<tr><td>obat 127</td><td>Paket Asma I</td><td>Administrasi</td><td>225000</td></tr>
+<tr><td>obat 128</td><td>Paket Multiformis</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 31</td><td>Paket Rhinitis Alergi B</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 32</td><td>Paket Suspect TB</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 33</td><td>Paket Suspect TB Anak</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 34</td><td>Paket Observasi TBC</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 35</td><td>Paket Hemoptesis with OPE</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 36</td><td>Paket TBC Anak</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 37</td><td>Paket TB Paru Program</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 38</td><td>Paket TB Paru Program OAT</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 39</td><td>Paket TB Paru Intensif Lepasan</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 40</td><td>Paket TB Paru Lanjutan Lepasan</td><td>Administrasi</td><td>40000</td></tr>
+<tr><td>obat 41</td><td>Paket TB Paru Intensif Lepasan dan Alergi</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 43</td><td>Paket Pemeriksaan TB</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 45</td><td>Paket Sesak Bronkial</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 46</td><td>Paket SOPT dengan Inhaler</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 47</td><td>Paket Bronchiolitis</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 48</td><td>Paket Bronchiektasis Terinfeksi</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 49</td><td>Paket Bronchiektasis</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 50</td><td>Paket Bronchopneumonia</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 51</td><td>Paket Pneumonia</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 52</td><td>Paket Pneumonia Nasokomial</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 53</td><td>Paket Ca Paru</td><td>Administrasi</td><td>25000</td></tr>
+
+<tr><td>obat 56</td><td>Paket Dyspepsia</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 57</td><td>Paket Diare</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 58</td><td>Paket Gastroenteritis</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 59</td><td>Paket Maag/Ulcer</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 60</td><td>Paket Constipation</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 61</td><td>Paket Dislipidemia</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 62</td><td>Paket Gangguan Fungsi Liver</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 63</td><td>Paket Hipertensi</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 64</td><td>Paket Myalgia</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 65</td><td>Paket Headache</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 66</td><td>Paket Osteo/Rheumatoid Arthritis</td><td>Administrasi</td><td>60000</td></tr>
+<tr><td>obat 67</td><td>Paket Osteoarthritis</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 68</td><td>Paket Vertigo</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 69</td><td>Paket Kolic</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 70</td><td>Paket Colic</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 71</td><td>Paket Neurodermatitis</td><td>Administrasi</td><td>25000</td></tr>
+
+<tr><td>obat 72</td><td>Paket Observasi Febris</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 73</td><td>Paket Darah Typhoid</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 74</td><td>Paket Herpes</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 75</td><td>Paket Varicella</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 76</td><td>Paket Measles</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 77</td><td>Paket Oral Candidiasis</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 78</td><td>Paket Oral Time Imbalance</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 79</td><td>Paket Oral Ulkus</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 80</td><td>Paket Gizi Kurang</td><td>Administrasi</td><td>35000</td></tr>
+<tr><td>obat 81</td><td>Paket Mucopurulense</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 82</td><td>Paket Asma</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 83</td><td>Paket Amuba</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 84</td><td>Paket ILI</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 90</td><td>Paket Spasmo Common Cold</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 92</td><td>Paket Asma C</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 93</td><td>Paket Asma E</td><td>Administrasi</td><td>85000</td></tr>
+<tr><td>obat 94</td><td>Paket Asma D</td><td>Administrasi</td><td>85000</td></tr>
+<tr><td>obat 95</td><td>Paket Asma Nebul A</td><td>Administrasi</td><td>15000</td></tr>
+<tr><td>obat 96</td><td>Paket Asma Nebul B</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 97</td><td>Paket Asma Nebul C</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 98</td><td>Paket PPOK</td><td>Administrasi</td><td>250000</td></tr>
+<tr><td>obat 99</td><td>Paket PPOK Nebul A</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 100</td><td>Paket Asma A</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 101</td><td>Paket PPOK F</td><td>Administrasi</td><td>50000</td></tr>
+<tr><td>obat 112</td><td>Paket Gastritis/Gangguan Pencernaan</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 113</td><td>Paket Gastritis/Gangguan Pencernaan B</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 114</td><td>Paket Rheum Musculoskeletal</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 115</td><td>Paket Bronchitis</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 116</td><td>Paket Hipertensi</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 117</td><td>Paket DM A</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 118</td><td>Paket DM B</td><td>Administrasi</td><td>70000</td></tr>
+<tr><td>obat 119</td><td>Paket DM C</td><td>Administrasi</td><td>170000</td></tr>
+<tr><td>obat 120</td><td>Paket Asma B</td><td>Administrasi</td><td>75000</td></tr>
+<tr><td>obat 121</td><td>Paket Vitamin I</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 122</td><td>Paket CHF</td><td>Administrasi</td><td>30000</td></tr>
+<tr><td>obat 123</td><td>Paket TBC 2 Minggu</td><td>Administrasi</td><td>25000</td></tr>
+<tr><td>obat 125</td><td>Paket Asma</td><td>Administrasi</td><td>120000</td></tr>
+<tr><td>obat 126</td><td>Paket Asma D</td><td>Administrasi</td><td>230000</td></tr>
+<tr><td>obat 127</td><td>Paket PPOK A</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 128</td><td>Paket PPOK B</td><td>Administrasi</td><td>45000</td></tr>
+<tr><td>obat 129</td><td>Paket PPOK C</td><td>Administrasi</td><td>250000</td></tr>
+<tr><td>obat 130</td><td>Paket PPOK D</td><td>Administrasi</td><td>300000</td></tr>
+
+</tbody>
+</table>
+
+<script>
+document.getElementById("searchInput").addEventListener("keyup", function() {
+    let filter = this.value.toLowerCase();
+    let rows = document.querySelectorAll("#tarifTable tbody tr");
+
+    rows.forEach(row => {
+        let text = row.innerText.toLowerCase();
+        row.style.display = text.includes(filter) ? "" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
